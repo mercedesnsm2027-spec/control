@@ -1,6 +1,4 @@
-// Datos de tu proyecto de Supabase: Project Settings > API Keys
-// Usa SOLO la clave pública ("publishable" o "anon"). Nunca la "secret" ni la "service_role".
 window.CONFIG = {
-  url: "",    // ejemplo: https://abcdefgh.supabase.co
-  clave: ""   // ejemplo: sb_publishable_...
+  url: "https://dsuybwybbklkwxhergmy.supabase.co",
+  clave: "sb_publishable_KGkOqNBaH7pXtkTLFpRl_g_dj8NNg9F"
 };
